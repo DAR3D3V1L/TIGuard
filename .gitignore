@@ -1,0 +1,151 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+/lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+backend/venv/
+backend/.venv/
+
+# Environment Variables
+.env
+.env.local
+backend/.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TIGuard Specific - Large files and artifacts
+backend/data/
+!backend/data/.gitkeep
+!backend/data/augmented/
+!backend/data/processed/
+!backend/data/m9_review/
+backend/models/*.pkl
+backend/models/*.joblib
+backend/models/*.pth
+backend/models/*.bin
+backend/models/*.onnx
+backend/models/*.npz
+!backend/models/.gitkeep
+backend/results/
+!backend/results/.gitkeep
+backend/logs/
+backend/logs/*.log
+
+# Keep experiment results (JSON only)
+!backend/models/**/*.json
+!backend/models/**/*.png
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary test files
+backend/test_*.py
+backend/verify_*.py
+backend/check_*.py
+backend/comprehensive_api_test.py
+backend/api_test_results.json
+backend/TEST_API_RESULTS.md
+
+# Large output files
+backend/*_output.txt
+backend/investigation_output.txt
+backend/milestone*.txt
+
+# Private configuration and local runtime state
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.db
+*.log
+.npmrc
+*.local.json
+/.claude/
+/.playwright-cli/
+/.taste-skill/
+/portfolio/
+/archive/
+/Resources/
+
+# Local drafts, paper collections and generated reports
+/Docs/*/
+/Docs/INDEX.md
+/Docs/*-live.png
+/Docs/TIGuard-Medium.*
+/FUSION_FINAL_VERDICT.md
+/METHODOLOGY_IMPLEMENTATION_STATUS.md
+/OBJECTIVE_4_COMPLETION_SUMMARY.md
+/OBJECTIVE_4_PHASE_3_DECISION.md
+/ORIGINAL_METHODOLOGY_COMPLETION_ASSESSMENT.md
+/RESEARCH_OBJECTIVES_FINAL_STATUS.md
+/SHAP_ANOMALY_FEASIBILITY.md
+/SHAP_EXPERIMENT_RESULTS.md
+/SHAP_IMPLEMENTATION_AUDIT.md
+/SHAP_LIMITATIONS_AND_NEXT_STEPS.md
+/VALIDATION_RESULTS.md
+/*.txt
+/*.csv
+/test_*.json
+/backend/*.pdf
+/backend/*.docx
+/backend/*.csv
+/backend/benchmark_results.json
+/backend/create_research_paper.py
+/backend/README.md
+/tiguard-frontend/FRONTEND_SETUP_COMPLETE.md
+/tiguard-frontend/README.md
+/tiguard-frontend/tiguard-review.png
+/tiguard-frontend/public/assets/
+/tiguard-frontend/public/file.svg
+/tiguard-frontend/public/globe.svg
+/tiguard-frontend/public/next.svg
+/tiguard-frontend/public/vercel.svg
+/tiguard-frontend/public/window.svg
+
+# Internal research reports and generated test output
+/Docs/INTEGRATION.md
+/Docs/DATASET_SPLIT_DESIGN.md
+/Docs/DETECTION_FAILURE_ANALYSIS.md
+/backend/tests/sklearn*_results.json

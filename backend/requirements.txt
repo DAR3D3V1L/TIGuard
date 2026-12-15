@@ -1,0 +1,38 @@
+# TIGuard Backend Dependencies
+# Python 3.10+
+
+# API Framework
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.0
+pydantic-settings==2.5.2
+python-multipart==0.0.12
+
+# ML Core
+sentence-transformers==3.2.0
+scikit-learn==1.5.2
+numpy==2.1.2
+scipy==1.14.1
+
+# Explainability
+# Note: SHAP requires C++ build tools on Windows
+# If installation fails, use: pip install shap --no-build-isolation
+# Or install from pre-built wheel: https://github.com/shap/shap/releases
+shap>=0.44.0  # Relaxed version constraint
+
+# Data Handling
+pandas==2.2.3
+datasets==3.1.0  # Optional, for HuggingFace datasets
+
+# Testing
+pytest==8.3.3
+httpx==0.27.2
+
+# Utilities
+joblib==1.4.2
+python-dotenv==1.0.1
+
+# Optional (for experiments/notebooks)
+# jupyter==1.1.1
+# matplotlib==3.9.2
+# seaborn==0.13.2

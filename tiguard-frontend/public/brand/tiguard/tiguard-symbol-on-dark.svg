@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">TIGuard symbol (dark background)</title>
+  <g id="symbol">
+    <path fill="#FFFFFF" d="M 25 31 H 231 V 63 H 25 Z M 25 112 H 135 V 144 H 25 Z M 25 193 H 231 V 225 H 25 Z"/>
+    <path fill="#F59E0B" d="M 198 95.5 L 230.5 128 L 198 160.5 L 165.5 128 Z"/>
+  </g>
+</svg>

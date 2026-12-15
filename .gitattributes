@@ -1,0 +1,2 @@
+backend/data/manifests/v1/groups.csv text eol=lf
+backend/results/dataset_integrity_audit.json text eol=lf

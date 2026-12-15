@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 256" width="864" height="256" role="img" aria-labelledby="title">
+  <title id="title">TIGuard horizontal logo (dark background)</title>
+  <g id="symbol">
+    <path fill="#FFFFFF" d="M 25 31 H 231 V 63 H 25 Z M 25 112 H 135 V 144 H 25 Z M 25 193 H 231 V 225 H 25 Z"/>
+    <path fill="#F59E0B" d="M 198 95.5 L 230.5 128 L 198 160.5 L 165.5 128 Z"/>
+  </g>
+  <g id="wordmark" transform="translate(284 0)">
+    <path fill="#FFFFFF" d="M 0 74 H 74 V 90 H 46 V 182 H 28 V 90 H 0 Z"/>
+    <path fill="#FFFFFF" d="M 90 74 H 108 V 182 H 90 Z"/>
+    <path fill="#FFFFFF" d="M 213.9 100 A 42 42 0 0 0 132 113 V 143 A 42 42 0 0 0 216 143 V 126 H 176 V 142 H 199 V 143 A 25 25 0 0 1 149 143 V 113 A 25 25 0 0 1 195.4 100 Z"/>
+    <path fill="#FFFFFF" d="M 236 102 H 253 V 153 A 15 15 0 0 0 283 153 V 102 H 300 V 182 H 283 V 181.3 A 32 32 0 0 1 236 153 Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M 401 102 V 182 H 384 V 176.3 A 43 43 0 1 1 384 107.8 V 102 Z M 358 116 A 26 26 0 1 0 358 168 A 26 26 0 1 0 358 116 Z"/>
+    <path fill="#FFFFFF" d="M 421 102 H 438 V 102.7 A 32 32 0 0 1 453 99 H 465 V 116 H 453 A 15 15 0 0 0 438 131 V 182 H 421 Z"/>
+    <path fill="#FFFFFF" fill-rule="evenodd" d="M 536 74 H 553 V 182 H 536 V 176.3 A 43 43 0 1 1 536 107.8 Z M 510 116 A 26 26 0 1 0 510 168 A 26 26 0 1 0 510 116 Z"/>
+  </g>
+</svg>

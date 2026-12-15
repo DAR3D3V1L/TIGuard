@@ -1,0 +1,23 @@
+{
+  "name": "TIGuard Research",
+  "short_name": "TIGuard",
+  "description": "Academic research interface for indirect prompt injection detection in tool outputs",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#16202A",
+  "theme_color": "#16202A",
+  "icons": [
+    {
+      "src": "/brand/tiguard/tiguard-app-icon-color.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "utilities",
+    "productivity"
+  ]
+}
