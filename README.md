@@ -132,3 +132,4 @@ Invoke-WebRequest 'https://huggingface.co/datasets/SamJoshua/tool-output-injecti
 ```
 
 The external evaluator checks the partition and model hashes and scores only tool text. Use this partition solely to reproduce the frozen result. Raw research files, split manifests and generated evaluation reports are kept outside the public source release. [Dashboard screenshot](Docs/tiguard-workbench.jpg).
+<img width="1740" height="111" alt="image" src="https://github.com/user-attachments/assets/fb4d4c95-4f7e-4a66-9c66-589b3c8e9d7e" />
